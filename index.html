@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>15ª GRE — Gerência Regional de Educação</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================================================
+       NAVBAR — padrão fixo 15ª GRE
+       ================================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="gov-divider" aria-hidden="true">
+      <span class="gov-stripe gov-yellow"></span>
+      <span class="gov-stripe gov-red"></span>
+      <span class="gov-stripe gov-blue"></span>
+      <span class="gov-stripe gov-green"></span>
+      <span class="gov-stripe gov-black"></span>
+    </div>
+    <div class="navbar-inner container">
+      <a href="#inicio" class="navbar-brand" aria-label="15ª GRE — Início">
+        <img src="public/logo_15gre.png" alt="15ª Gerência Regional de Educação">
+      </a>
+      <ul class="navbar-links" id="navLinks">
+        <li><a href="#inicio"      class="nav-link active" data-section="inicio">Início</a></li>
+        <li><a href="#mapa-gre"    class="nav-link"        data-section="mapa-gre">Escolas</a></li>
+        <li><a href="#indicadores" class="nav-link"        data-section="indicadores">Indicadores</a></li>
+        <li class="nav-divider" aria-hidden="true"></li>
+        <li><a href="#setores"     class="nav-link"        data-section="setores">Setores</a></li>
+        <li><a href="#sobre"       class="nav-link"        data-section="sobre">Sobre</a></li>
+      </ul>
+      <button class="navbar-burger" id="navBurger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="navbar-drawer" id="navDrawer">
+      <ul class="container">
+        <li><a href="#inicio"        class="drawer-link">Início</a></li>
+        <li><a href="#acesso-rapido" class="drawer-link">Sistemas</a></li>
+        <li><a href="#mapa-gre"      class="drawer-link">Escolas</a></li>
+        <li><a href="#indicadores"   class="drawer-link">Indicadores</a></li>
+        <li><a href="#noticias"      class="drawer-link">Notícias</a></li>
+        <li><a href="#footer"        class="drawer-link">Contato</a></li>
+      </ul>
+    </div>
+  </nav>
+  <!-- FIM NAVBAR -->
+
+  <!-- ================================================
+       HERO — Opção A (página principal)
+       ================================================ -->
+  <section id="inicio" class="hero-gre">
+    <div class="hero-gre-bg"></div>
+    <div class="hero-gre-dots"></div>
+    <div class="hero-gre-glow"></div>
+    <div class="container hero-gre-container">
+      <div class="hero-gre-grid">
+        <div class="hero-gre-left">
+
+          <div class="hero-gre-badge fade-up fade-up-1">
+            <svg width="12" height="12" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"/>
+            </svg>
+            Queimadas-PB &bull; 15ª GRE
+          </div>
+
+          <h1 class="hero-gre-title fade-up fade-up-2">
+            Educação que <span class="hero-gre-accent">transforma</span> vidas
+          </h1>
+
+          <p class="hero-gre-subtitle fade-up fade-up-3">
+            A 15ª Gerência Regional de Educação coordena, apoia e supervisiona as ações
+            educacionais nas escolas públicas estaduais da região, promovendo qualidade
+            e equidade no ensino.
+          </p>
+
+          <div class="hero-gre-ctas fade-up fade-up-4">
+            <a href="#sobre" class="btn-gre-primary">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+              </svg>
+              Conheça a GRE
+            </a>
+            <a href="#municipios" class="btn-gre-secondary">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6"/>
+              </svg>
+              Ver Municípios
+            </a>
+          </div>
+
+          <div class="hero-gre-stats fade-up fade-up-5">
+            <div class="hero-stat-item">
+              <div class="hero-stat-num">+12.000</div>
+              <div class="hero-stat-label">Estudantes</div>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat-item">
+              <div class="hero-stat-num">48</div>
+              <div class="hero-stat-label">Escolas</div>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div class="hero-stat-item">
+              <div class="hero-stat-num">15</div>
+              <div class="hero-stat-label">Municípios</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+    <div class="hero-gre-wave" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 56" preserveAspectRatio="none">
+        <path d="M0,40 C240,0 480,56 720,30 C960,4 1200,52 1440,22 L1440,56 L0,56 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+  </section>
+  <!-- FIM HERO -->
+
+  <!-- ══════════════════ SOBRE ══════════════════ -->
+  <section class="section-sobre" id="sobre">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-5" data-aos="fade-right">
+          <div class="sobre-visual">
+            <div class="sobre-img-box">
+              <div class="sobre-icon-grid">
+                <div class="sg-item sg-primary"><i class="bi bi-book-fill"></i></div>
+                <div class="sg-item sg-accent"><i class="bi bi-lightbulb-fill"></i></div>
+                <div class="sg-item sg-secondary"><i class="bi bi-graph-up-arrow"></i></div>
+                <div class="sg-item sg-dark"><i class="bi bi-star-fill"></i></div>
+              </div>
+              <div class="sobre-badge-float">
+                <i class="bi bi-patch-check-fill"></i> Gestão Pública de Qualidade
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-7" data-aos="fade-left">
+          <div class="section-label">Sobre a GRE</div>
+          <h2 class="section-title">O que é a <span class="text-highlight">Gerência Regional</span> de Educação?</h2>
+          <p class="section-text">A Gerência Regional de Educação (GRE) é um órgão descentralizado da Secretaria de Estado da Educação da Paraíba. Sua principal missão é articular, coordenar e monitorar as políticas educacionais do estado no âmbito regional, garantindo que as diretrizes estaduais sejam implementadas com eficiência e eficácia em todas as escolas de sua área de abrangência.</p>
+          <p class="section-text">A GRE atua como elo entre a Secretaria de Educação e as escolas, prestando suporte pedagógico, administrativo e técnico aos gestores escolares, professores e demais profissionais da educação.</p>
+          <div class="sobre-stats d-flex flex-wrap gap-4 mt-4">
+            <div class="stat-item">
+              <strong class="stat-number">2003</strong>
+              <span class="stat-label">Ano de fundação</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong class="stat-number">15+</strong>
+              <span class="stat-label">Anos de atuação regional</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <strong class="stat-number">98%</strong>
+              <span class="stat-label">Escolas assessoradas</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ HISTÓRIA ══════════════════ -->
+  <section class="section-historia" id="historia">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <div class="section-label">Nossa Trajetória</div>
+        <h2 class="section-title">História da <span class="text-highlight">GRE</span></h2>
+        <p class="section-subtitle">Uma linha do tempo de conquistas e compromisso com a educação pública paraibana</p>
+      </div>
+
+      <div class="timeline" data-aos="fade-up">
+        <div class="timeline-item timeline-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2025</span>
+            <h4>Criação da GRE</h4>
+            <p>Instituída pela Secretaria de Estado da Educação da Paraíba como parte da política de descentralização administrativa, visando maior proximidade com as escolas regionais.</p>
+          </div>
+        </div>
+        <div class="timeline-item timeline-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2025</span>
+            <h4>Expansão de Municípios</h4>
+            <p>Ampliação da área de abrangência, incorporando novos municípios e aumentando o número de escolas assistidas pela gerência regional.</p>
+          </div>
+        </div>
+        <div class="timeline-item timeline-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2025</span>
+            <h4>Modernização Pedagógica</h4>
+            <p>Implementação de programas de formação continuada para professores e gestores, com foco em metodologias ativas e uso de tecnologias educacionais.</p>
+          </div>
+        </div>
+        <div class="timeline-item timeline-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2025</span>
+            <h4>Novo Ensino Médio</h4>
+            <p>Articulação e suporte às escolas da região para a implementação do Novo Ensino Médio, com foco nos itinerários formativos e protagonismo estudantil.</p>
+          </div>
+        </div>
+        <div class="timeline-item timeline-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2026</span>
+            <h4>Formação de Gestores</h4>
+            <p>Lançamento do programa de formação de diretores e coordenadores pedagógicos, fortalecendo a liderança escolar e a qualidade da gestão nas unidades da rede.</p>
+          </div>
+        </div>
+        <div class="timeline-item timeline-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2026</span>
+            <h4>Gestão Digital e Inovação</h4>
+            <p>Implantação de sistemas digitais de monitoramento, frequência e desempenho estudantil, tornando a gestão escolar mais transparente e eficiente.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ ESTRUTURA ══════════════════ -->
+  <section class="section-estrutura" id="estrutura">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <div class="section-label">Organização Interna</div>
+        <h2 class="section-title">Estrutura da <span class="text-highlight">GRE</span></h2>
+        <p class="section-subtitle">Conheça os setores e divisões que compõem a gerência regional</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="estrutura-card">
+            <div class="ec-icon ec-primary">
+              <i class="bi bi-person-badge-fill"></i>
+            </div>
+            <h4>Gerência Regional</h4>
+            <p>Responsável pela coordenação geral das ações educacionais da região, articulando as políticas da Secretaria Estadual com a realidade local.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="estrutura-card">
+            <div class="ec-icon ec-secondary">
+              <i class="bi bi-journal-text"></i>
+            </div>
+            <h4>Setor Pedagógico</h4>
+            <p>Suporte às escolas em questões curriculares, projetos pedagógicos, formação de professores e monitoramento dos indicadores de aprendizagem.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+          <div class="estrutura-card">
+            <div class="ec-icon ec-accent">
+              <i class="bi bi-clipboard2-data-fill"></i>
+            </div>
+            <h4>Setor Administrativo</h4>
+            <p>Gestão de recursos humanos, patrimônio, finanças e processos administrativos das escolas vinculadas à gerência.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="estrutura-card">
+            <div class="ec-icon ec-danger">
+              <i class="bi bi-shield-check-fill"></i>
+            </div>
+            <h4>Orientação Educacional</h4>
+            <p>Apoio psicopedagógico, acompanhamento de casos de vulnerabilidade e promoção do bem-estar dos estudantes.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+          <div class="estrutura-card">
+            <div class="ec-icon ec-primary">
+              <i class="bi bi-laptop-fill"></i>
+            </div>
+            <h4>Tecnologia Educacional</h4>
+            <p>Implantação e suporte de ferramentas tecnológicas, laboratórios de informática e plataformas digitais de ensino.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
+          <div class="estrutura-card">
+            <div class="ec-icon ec-secondary">
+              <i class="bi bi-bar-chart-fill"></i>
+            </div>
+            <h4>Avaliação e Monitoramento</h4>
+            <p>Análise dos resultados do SAEPE, SAEB, ENEM e outros indicadores para subsidiar tomadas de decisão pedagógica.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ MUNICÍPIOS ══════════════════ -->
+  <section class="section-municipios" id="municipios">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <div class="section-label">Área de Abrangência</div>
+        <h2 class="section-title">Municípios <span class="text-highlight">Atendidos</span></h2>
+        <p class="section-subtitle">A GRE atende escolas estaduais em 15 municípios da região</p>
+      </div>
+
+      <div class="municipios-search mb-4" data-aos="fade-up">
+        <div class="input-group input-municipio">
+          <span class="input-group-text"><i class="bi bi-search"></i></span>
+          <input type="text" class="form-control" id="municipioSearch" placeholder="Buscar município..." />
+        </div>
+      </div>
+
+      <div class="row g-3" id="municipiosGrid">
+        <!-- cards gerados via JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ EQUIPE ══════════════════ -->
+  <section class="section-equipe" id="equipe">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <div class="section-label">Nossos Profissionais</div>
+        <h2 class="section-title">Equipe <span class="text-highlight">GRE</span></h2>
+        <p class="section-subtitle">Pessoas dedicadas ao fortalecimento da educação pública regional</p>
+      </div>
+
+      <div class="row g-4 justify-content-center">
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="0">
+          <div class="equipe-card">
+            <div class="ec-avatar ec-av-primary">
+              <i class="bi bi-person-fill"></i>
+            </div>
+            <h5>Rubenice</h5>
+            <span class="ec-role">Gerente Regional</span>
+            <p>Mestre em Gestão Educacional, com 20 anos de experiência em políticas públicas de educação.</p>
+            <div class="ec-socials">
+              <a href="#" aria-label="E-mail"><i class="bi bi-envelope-fill"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+          <div class="equipe-card">
+            <div class="ec-avatar ec-av-secondary">
+              <i class="bi bi-person-fill"></i>
+            </div>
+            <h5>Renato</h5>
+            <span class="ec-role">Coordenador Pedagógico</span>
+            <p>Especialista em Currículo e Avaliação, responsável pela formação continuada dos docentes da rede.</p>
+            <div class="ec-socials">
+              <a href="#" aria-label="E-mail"><i class="bi bi-envelope-fill"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+          <div class="equipe-card">
+            <div class="ec-avatar ec-av-accent">
+              <i class="bi bi-person-fill"></i>
+            </div>
+            <h5>Emerson</h5>
+            <span class="ec-role">Assistente Administrativo</span>
+            <p>Graduada em Administração Pública, coordena os fluxos administrativos e de recursos humanos.</p>
+            <div class="ec-socials">
+              <a href="#" aria-label="E-mail"><i class="bi bi-envelope-fill"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+          <div class="equipe-card">
+            <div class="ec-avatar ec-av-primary">
+              <i class="bi bi-person-fill"></i>
+            </div>
+            <h5>Alan</h5>
+            <span class="ec-role">Técnico em TI Educacional</span>
+            <p>Responsável pela infraestrutura tecnológica das escolas e implementação de plataformas digitais.</p>
+            <div class="ec-socials">
+              <a href="#" aria-label="E-mail"><i class="bi bi-envelope-fill"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ MISSÃO VISÃO VALORES ══════════════════ -->
+  <section class="section-mvv" id="mvv">
+    <div class="container">
+      <div class="text-center mb-5" data-aos="fade-up">
+        <div class="section-label">Princípios Institucionais</div>
+        <h2 class="section-title">Missão, Visão e <span class="text-highlight">Valores</span></h2>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="0">
+          <div class="mvv-card mvv-missao">
+            <div class="mvv-icon">
+              <i class="bi bi-bullseye"></i>
+            </div>
+            <h3>Missão</h3>
+            <p>Articular, coordenar e monitorar as políticas educacionais estaduais no âmbito regional, garantindo suporte pedagógico e administrativo às escolas para promover uma educação pública de qualidade, equitativa e inclusiva.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="150">
+          <div class="mvv-card mvv-visao">
+            <div class="mvv-icon">
+              <i class="bi bi-eye-fill"></i>
+            </div>
+            <h3>Visão</h3>
+            <p>Ser reconhecida como uma gerência regional de excelência, referência em gestão educacional participativa, inovadora e comprometida com a transformação social por meio da educação até 2030.</p>
+          </div>
+        </div>
+        <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+          <div class="mvv-card mvv-valores">
+            <div class="mvv-icon">
+              <i class="bi bi-gem"></i>
+            </div>
+            <h3>Valores</h3>
+            <ul class="mvv-list">
+              <li><i class="bi bi-check2-circle"></i> Transparência e ética pública</li>
+              <li><i class="bi bi-check2-circle"></i> Comprometimento com a aprendizagem</li>
+              <li><i class="bi bi-check2-circle"></i> Respeito à diversidade</li>
+              <li><i class="bi bi-check2-circle"></i> Gestão democrática e participativa</li>
+              <li><i class="bi bi-check2-circle"></i> Inovação pedagógica</li>
+              <li><i class="bi bi-check2-circle"></i> Equidade e inclusão social</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       FOOTER — padrão fixo 15ª GRE
+       ================================================ -->
+  <div class="gov-divider" aria-hidden="true">
+    <span class="gov-stripe gov-yellow"></span>
+    <span class="gov-stripe gov-red"></span>
+    <span class="gov-stripe gov-blue"></span>
+    <span class="gov-stripe gov-green"></span>
+    <span class="gov-stripe gov-black"></span>
+  </div>
+
+  <footer id="footer" class="site-footer">
+    <div class="container footer-main">
+      <div class="row g-5">
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="mb-4">
+            <img src="public/logo_15gre.png" alt="15ª GRE" class="footer-logo" onerror="this.style.display='none'">
+          </div>
+          <p class="footer-desc">
+            Responsável pela gestão e supervisão das unidades de educação básica nos 15 municípios da regional,
+            promovendo qualidade, equidade e inovação no ensino público estadual.
+          </p>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <h6 class="footer-col-heading">Links Úteis</h6>
+          <ul class="footer-link-list">
+            <li><a href="#">SEECT Paraíba</a></li>
+            <li><a href="#">Governo da Paraíba</a></li>
+            <li><a href="#">SIAGE</a></li>
+            <li><a href="#">Portal do Professor</a></li>
+            <li><a href="#">INEP</a></li>
+            <li><a href="#">MEC</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <h6 class="footer-col-heading">Navegação</h6>
+          <ul class="footer-link-list">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#acesso-rapido">Sistemas</a></li>
+            <li><a href="#mapa-gre">Mapa Escolar</a></li>
+            <li><a href="#indicadores">Indicadores</a></li>
+            <li><a href="#noticias">Notícias</a></li>
+          </ul>
+        </div>
+
+        <div class="col-12 col-sm-6 col-lg-3">
+          <h6 class="footer-col-heading">Contato</h6>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+              <span>R. Padre Rolim, 270 — Centro<br>Queimadas — PB, CEP 58180-000</span>
+            </div>
+            <div class="footer-contact-item">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+              </svg>
+              <span>(83) 3371-0000</span>
+            </div>
+            <div class="footer-contact-item">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+              </svg>
+              <span>15gre@seect.pb.gov.br</span>
+            </div>
+            <div class="footer-contact-item">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+              <span>Segunda a Sexta: 7h às 13h</span>
+            </div>
+          </div>
+          <div class="footer-social">
+            <a href="#" class="social-btn" aria-label="Facebook">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+              </svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="Instagram">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="YouTube">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/>
+                <polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/>
+              </svg>
+            </a>
+            <a href="#" class="social-btn" aria-label="WhatsApp">
+              <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" viewBox="0 0 24 24">
+                <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="footer-bottom-bar">
+      <div class="container footer-bottom-inner">
+        <span class="footer-copyright">© 2026 15ª GRE — Paraíba. Todos os direitos reservados.</span>
+        <div class="footer-policies">
+          <a href="#">Política de Privacidade</a>
+          <span class="footer-sep">|</span>
+          <a href="#">Acessibilidade</a>
+          <span class="footer-sep">|</span>
+          <a href="#">Mapa do Site</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- FIM FOOTER -->
+
+  <!-- Toast Notification -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index:9999">
+    <div id="toastMsg" class="toast align-items-center text-white border-0" role="alert">
+      <div class="d-flex">
+        <div class="toast-body" id="toastBody">Mensagem enviada com sucesso!</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
